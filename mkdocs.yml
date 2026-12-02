@@ -172,7 +172,7 @@ extra_javascript:
   - javascripts/ui-perf.js?v=20261111d
 
 extra_css:
-  - stylesheets/edwinos.css?v=20261111e  # Unified EdwinOS cascade
+  - stylesheets/edwinos.css?v=20261202  # Unified EdwinOS cascade
 
 # --- 7. Academic homepage ---
 nav:

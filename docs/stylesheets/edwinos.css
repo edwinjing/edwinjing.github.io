@@ -7921,6 +7921,10 @@ body.is-homepage .academic-home-layout .cv-lab-row .cv-title a:hover {
     object-fit: contain;
 }
 
+.academic-home-layout .cv-lab-logo--sjtu {
+    aspect-ratio: auto;
+}
+
 .academic-home-layout .cv-lab-logo .cv-lab-logo__dark {
     display: none;
 }

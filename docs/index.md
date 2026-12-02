@@ -122,7 +122,7 @@ description: "Personal academic homepage of Chen Jing (经宸), a Mechanical Eng
     </section>
 
     <section class="academic-section" id="experience" data-overview-reveal="experiences">
-      <h2 class="section-title"><span class="title-dash"></span>Selected Experiences</h2>
+      <h2 class="section-title"><span class="title-dash"></span>Research Experiences</h2>
       <div class="cv-experience-list">
         <div class="cv-item">
           <div class="cv-content cv-lab-content">
@@ -136,6 +136,19 @@ description: "Personal academic homepage of Chen Jing (经宸), a Mechanical Eng
                 <p class="cv-subtitle">Research Assistant — Whole-body control · Reinforcement learning · Reward tuning · Sim2Sim &amp; Sim2Real</p>
               </div>
               <p class="cv-time">Jun. 2026 — Present</p>
+            </div>
+          </div>
+        </div>
+        <div class="cv-item">
+          <div class="cv-content cv-lab-content">
+            <div class="cv-lab-row">
+              <div class="cv-lab-logo cv-lab-logo--sjtu">
+                <img class="off-glb" src="assets/images/labs/shanghai-jiao-tong-university.webp" alt="Shanghai Jiao Tong University" width="660" height="217" loading="lazy" decoding="async">
+              </div>
+              <div class="cv-lab-main">
+                <h3 class="cv-title"><a href="https://scalelab-sjtu.github.io/" target="_blank" rel="noopener noreferrer">ScaleLab</a>, SJTU</h3>
+                <p class="cv-subtitle">Research Assistant — Embodied Agent</p>
+              </div>
             </div>
           </div>
         </div>
