@@ -143,7 +143,7 @@ description: "Personal academic homepage of Chen Jing (经宸), a Mechanical Eng
           <div class="cv-content cv-lab-content">
             <div class="cv-lab-row">
               <div class="cv-lab-logo cv-lab-logo--sjtu">
-                <img class="off-glb" src="assets/images/labs/shanghai-jiao-tong-university.webp" alt="Shanghai Jiao Tong University" width="660" height="217" loading="lazy" decoding="async">
+                <img class="off-glb" src="assets/images/labs/shanghai-jiao-tong-university.webp" alt="Shanghai Jiao Tong University" width="660" height="217" loading="eager" decoding="async">
               </div>
               <div class="cv-lab-main">
                 <h3 class="cv-title"><a href="https://scalelab-sjtu.github.io/" target="_blank" rel="noopener noreferrer">ScaleLab</a>, SJTU</h3>
