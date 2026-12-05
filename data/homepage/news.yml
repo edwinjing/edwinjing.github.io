@@ -16,10 +16,7 @@ entries:
     text: "Honored as Outstanding Student, Pacesetter in Academic Excellence, and Pacesetter in International Exchange by Zhejiang University!"
 
   - date: "2026-09-16"
-    text: "🎉Our short paper was accepted for a 2-minute spotlight presentation at the MoMA.v5 Workshop at IROS 2026!"
+    text: "🎉 Our short paper was accepted for a 2-minute spotlight presentation at the MoMA.v5 Workshop at IROS 2026!"
     inline_link:
       label: "MoMA.v5 Workshop at IROS 2026"
       url: "https://mobile-manipulation.net/events/moma-iros26/"
-
-  - date: "2026-07-13"
-    text: "Released EdwinOS 2.1.2 on July 13, 2026, further refining the GitHub-inspired experience for the personal website!"

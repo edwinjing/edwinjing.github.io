@@ -18,18 +18,11 @@ description: "Personal academic homepage of Chen Jing (经宸), a Mechanical Eng
       <div class="profile-name-wrap">
         <h1 class="profile-name">Chen Jing <span class="profile-cn-name">(经宸)</span></h1>
         <p class="profile-pronouns">Edwin · he/him</p>
-        <p class="profile-role">Undergraduate Student</p>
+        <p class="profile-role">Embodied AI &amp; Robotics</p>
       </div>
 
       <div class="profile-actions">
         <a href="assets/cv/chen-jing-cv.pdf" class="btn-github-action" target="_blank" rel="noopener">Resume</a>
-      </div>
-
-      <div class="profile-followers">
-        <a href="./HOME/friends/" class="follower-link">
-          <svg class="meta-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.68 1.5 1.5 0 0 0-.14-2.828.75.75 0 0 1-.714-.807l.006-.051A1.5 1.5 0 0 0 11 4Z"></path></svg>
-          <span class="follower-text"><span class="follower-count" id="friend-count" data-friend-count-static="true">2</span> followers <span class="follower-separator">·</span> followings</span>
-        </a>
       </div>
 
       <ul class="profile-meta">
@@ -54,6 +47,13 @@ description: "Personal academic homepage of Chen Jing (经宸), a Mechanical Eng
         <a href="https://www.youtube.com/@EdwinJing" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><svg class="social-icon" aria-hidden="true" viewBox="0 0 576 512"><path d="M549.7 124.1c-6.2-23.7-24.8-42.3-48.3-48.6C458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5c-23.5 6.3-42 24.9-48.3 48.6C15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8C117.3 448 288.1 448 288.1 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6V175.2l142.7 81.2z"></path></svg></a>
         <a href="https://x.com/EdwinJing661" target="_blank" rel="noopener" title="Twitter/X" aria-label="Twitter/X"><svg class="social-icon" aria-hidden="true" viewBox="0 0 448 512"><path d="M357.2 48h70.6L273.6 224.2 455 464H313L201.7 318.6 74.5 464H3.8l164.9-188.5L-5.2 48h145.6l100.5 132.9zm-24.8 373.8h39.1L119.1 88h-42z"></path></svg></a>
       </div>
+
+      <div class="profile-followers">
+        <a href="./HOME/friends/" class="follower-link">
+          <svg class="meta-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.68 1.5 1.5 0 0 0-.14-2.828.75.75 0 0 1-.714-.807l.006-.051A1.5 1.5 0 0 0 11 4Z"></path></svg>
+          <span class="follower-text"><span class="follower-count" id="friend-count" data-friend-count-static="true">2</span> friends <span class="follower-separator">·</span> links</span>
+        </a>
+      </div>
       </div>
     </div>
 
@@ -62,7 +62,7 @@ description: "Personal academic homepage of Chen Jing (经宸), a Mechanical Eng
   <main class="academic-content">
     <section class="academic-section about-section animate-slide-up" style="--anim-delay: 0.1s;">
       <h2 class="section-title about-heading"><span class="title-dash"></span>About Me</h2>
-      <p>Undergraduate researcher at <strong><a href="https://physicalintelligence-lab.github.io/" target="_blank" rel="noopener">Physical Intelligence Lab</a></strong>, ZJU, advised by <a href="https://rvclab.github.io/author/liangjing-yang/" target="_blank" rel="noopener">Prof. Liangjing Yang</a> and previously by <a href="https://physicalintelligence-lab.github.io/author/hua-chen/" target="_blank" rel="noopener">Prof. Hua Chen</a>. Research on embodied AI, focusing on legged locomotion and whole-body loco-manipulation. Recipient of <strong>Gold Medal &amp; First Prize</strong> at the World Robot Contest Finals (WRCF) and <strong>Outstanding Student</strong> of Zhejiang University (2025–2026). Maintainer of <strong><a href="https://edwinjing-blog.com/OsdNotes/">ENotes</a></strong>, an open notebook on robotics, embodied AI, and university coursework, with research notes and personal logs under <strong><a href="https://edwinjing-blog.com/经验分享/">More</a></strong> (mostly in Chinese).</p>
+      <p>Undergraduate researcher at <strong><a href="https://physicalintelligence-lab.github.io/" target="_blank" rel="noopener">Physical Intelligence Lab</a></strong> (ZJU, advised by <a href="https://rvclab.github.io/author/liangjing-yang/" target="_blank" rel="noopener">Prof. Liangjing Yang</a> and previously <a href="https://physicalintelligence-lab.github.io/author/hua-chen/" target="_blank" rel="noopener">Prof. Hua Chen</a>) and <strong><a href="https://scalelab-sjtu.github.io/" target="_blank" rel="noopener">ScaleLab</a></strong> (SJTU, advised by <a href="https://yaomarkmu.github.io/" target="_blank" rel="noopener">Prof. Yao Mu</a>). Research on <strong>embodied AI</strong>, focusing on <strong>legged locomotion</strong>, <strong>whole-body loco-manipulation</strong>, and <strong>embodied agents (RSI &amp; benchmarks)</strong> — recently contributing to <a href="#publications">BipedalWBC</a> (IROS 2026 MoMA.v5 Spotlight). Recipient of <strong>Gold Medal &amp; First Prize</strong> at the World Robot Contest Finals (WRCF) and <strong>Outstanding Student</strong> of Zhejiang University (2025–2026). Maintainer of <a href="https://edwinjing-blog.com/OsdNotes/">ENotes</a> and <a href="https://edwinjing-blog.com/经验分享/">More</a>.</p>
       <div class="about-background">
       <picture class="about-photo">
         <img class="off-glb" src="assets/images/about/chen-jing-photography-outpaint-v1-480.webp" srcset="assets/images/about/chen-jing-photography-outpaint-v1-480.webp 480w, assets/images/about/chen-jing-photography-outpaint-v1-960.webp 960w, assets/images/about/chen-jing-photography-outpaint-v1-1600.webp 1600w" sizes="900px" alt="Chen Jing holding a camera toward the evening landscape" width="1914" height="822" loading="eager" decoding="async">
@@ -71,8 +71,8 @@ description: "Personal academic homepage of Chen Jing (经宸), a Mechanical Eng
       <details class="about-profile-details">
       <summary>Detailed profile (详细个人介绍)</summary>
       <div class="about-profile-body">
-      <p style="--profile-reveal-order: 0;">Hi! I am Chen Jing (Chinese name: 经宸), a sophomore majoring in Mechanical Engineering at the <a href="https://zjui.intl.zju.edu.cn/" target="_blank" rel="noopener">ZJU-UIUC Institute (ZJUI)</a>, Zhejiang University. I am an undergraduate research assistant at the <a href="https://physicalintelligence-lab.github.io/" target="_blank" rel="noopener">Physical Intelligence Lab</a>, advised by <a href="https://rvclab.github.io/author/liangjing-yang/" target="_blank" rel="noopener">Prof. Liangjing Yang</a> and previously by <a href="https://physicalintelligence-lab.github.io/author/hua-chen/" target="_blank" rel="noopener">Prof. Hua Chen</a>.</p>
-      <p style="--profile-reveal-order: 1;">My research focuses on embodied AI, especially legged locomotion and whole-body loco-manipulation. I am also eager to explore other directions that move robotics forward, such as vision-language-action (VLA) models and world models.</p>
+      <p style="--profile-reveal-order: 0;">Hi! I am Chen Jing (Chinese name: 经宸), a sophomore majoring in Mechanical Engineering at the <a href="https://zjui.intl.zju.edu.cn/" target="_blank" rel="noopener">ZJU-UIUC Institute (ZJUI)</a>, Zhejiang University. I am an undergraduate research assistant at the <a href="https://physicalintelligence-lab.github.io/" target="_blank" rel="noopener">Physical Intelligence Lab</a> (ZJU, advised by <a href="https://rvclab.github.io/author/liangjing-yang/" target="_blank" rel="noopener">Prof. Liangjing Yang</a> and previously <a href="https://physicalintelligence-lab.github.io/author/hua-chen/" target="_blank" rel="noopener">Prof. Hua Chen</a>) and at <a href="https://scalelab-sjtu.github.io/" target="_blank" rel="noopener">ScaleLab</a> (SJTU, since Oct. 2026, advised by <a href="https://yaomarkmu.github.io/" target="_blank" rel="noopener">Prof. Yao Mu</a>).</p>
+      <p style="--profile-reveal-order: 1;">My research focuses on embodied AI, especially legged locomotion, whole-body loco-manipulation, and embodied agents (RSI and benchmarks). I am also eager to explore other directions that move robotics forward, such as vision-language-action (VLA) models and world models.</p>
       <p style="--profile-reveal-order: 2;">Recently, I contributed to <a href="https://arxiv.org/abs/2609.18930">a whole-body controller for a bipedal mobile manipulator</a> that tracks a single 6-DoF end-effector target, coordinating arm motion, posture adaptation, and stepping without explicit locomotion commands. My work covers:</p>
       <ul style="--profile-reveal-order: 3;">
       <li><strong>Reward tuning</strong> for RL-based whole-body control in Isaac Lab</li>
@@ -83,8 +83,8 @@ description: "Personal academic homepage of Chen Jing (经宸), a Mechanical Eng
       <p style="--profile-reveal-order: 5;">I come from a robotics-competition and mechanical-design background (WRCF, VEX, ZJU Mechanical Design Competition), which keeps me grounded in how things work on real hardware. I am eager to bridge the gap between simulation and reality to enable robots with more agile and dexterous behaviors.</p>
       <hr style="--profile-reveal-order: 6;">
       <div lang="zh-CN">
-      <p style="--profile-reveal-order: 7;">Hi！我是<strong>经宸 (English name: Chen Jing)</strong>，浙江大学–伊利诺伊大学厄巴纳-香槟校区联合学院（<a href="https://zjui.intl.zju.edu.cn/" target="_blank" rel="noopener">ZJUI</a>）机械工程专业大二学生。目前是 <a href="https://physicalintelligence-lab.github.io/" target="_blank" rel="noopener">Physical Intelligence Lab</a> 的本科生科研助理，师从<a href="https://rvclab.github.io/author/liangjing-yang/" target="_blank" rel="noopener">杨量景教授</a>，此前师从<a href="https://physicalintelligence-lab.github.io/author/hua-chen/" target="_blank" rel="noopener">谌骅教授</a>。</p>
-      <p style="--profile-reveal-order: 8;">我的研究方向是具身智能，尤其关注足式运动与全身移动操作。同时，我也乐于探索其他推动机器人发展的方向，例如视觉-语言-动作模型（VLA）与世界模型。</p>
+      <p style="--profile-reveal-order: 7;">Hi！我是<strong>经宸 (English name: Chen Jing)</strong>，浙江大学–伊利诺伊大学厄巴纳-香槟校区联合学院（<a href="https://zjui.intl.zju.edu.cn/" target="_blank" rel="noopener">ZJUI</a>）机械工程专业大二学生。目前在浙江大学 <a href="https://physicalintelligence-lab.github.io/" target="_blank" rel="noopener">Physical Intelligence Lab</a> 担任本科生科研助理，师从<a href="https://rvclab.github.io/author/liangjing-yang/" target="_blank" rel="noopener">杨量景教授</a>（此前师从<a href="https://physicalintelligence-lab.github.io/author/hua-chen/" target="_blank" rel="noopener">谌骅教授</a>）；自 2026 年 10 月起同时在上海交通大学 <a href="https://scalelab-sjtu.github.io/" target="_blank" rel="noopener">ScaleLab</a> 担任科研助理，师从<a href="https://yaomarkmu.github.io/" target="_blank" rel="noopener">穆尧教授</a>。</p>
+      <p style="--profile-reveal-order: 8;">我的研究方向是具身智能，尤其关注足式运动、全身移动操作以及 Embodied Agent（RSI 与 Benchmark）。同时，我也乐于探索其他推动机器人发展的方向，例如视觉-语言-动作模型（VLA）与世界模型。</p>
       <p style="--profile-reveal-order: 9;">近期，我参与了<a href="https://arxiv.org/abs/2609.18930">一项双足移动操作机器人的全身控制器工作</a>：仅给定一个 6-DoF 末端执行器目标，控制器即可协调手臂运动、姿态调整与迈步，无需显式的运动指令。我主要负责：</p>
       <ul style="--profile-reveal-order: 10;">
       <li>在 Isaac Lab 中为基于强化学习的全身控制进行<strong>奖励函数调参</strong></li>
@@ -128,8 +128,8 @@ description: "Personal academic homepage of Chen Jing (经宸), a Mechanical Eng
           <div class="cv-content cv-lab-content">
             <div class="cv-lab-row">
               <div class="cv-lab-logo">
-                <img class="cv-lab-logo__light off-glb" src="assets/images/labs/physical-intelligence-lab-light.png" alt="Physical Intelligence Lab" width="461" height="70" loading="lazy" decoding="async">
-                <img class="cv-lab-logo__dark off-glb" src="assets/images/labs/physical-intelligence-lab-dark.png" alt="Physical Intelligence Lab" width="461" height="70" loading="lazy" decoding="async">
+                <img class="cv-lab-logo__light off-glb" src="assets/images/labs/physical-intelligence-lab-light.png" alt="Physical Intelligence Lab" width="461" height="70" loading="eager" decoding="async">
+                <img class="cv-lab-logo__dark off-glb" src="assets/images/labs/physical-intelligence-lab-dark.png" alt="Physical Intelligence Lab" width="461" height="70" loading="eager" decoding="async">
               </div>
               <div class="cv-lab-main">
                 <h3 class="cv-title"><a href="https://physicalintelligence-lab.github.io/" target="_blank" rel="noopener noreferrer">Physical Intelligence Lab</a>, ZJU</h3>
@@ -147,8 +147,9 @@ description: "Personal academic homepage of Chen Jing (经宸), a Mechanical Eng
               </div>
               <div class="cv-lab-main">
                 <h3 class="cv-title"><a href="https://scalelab-sjtu.github.io/" target="_blank" rel="noopener noreferrer">ScaleLab</a>, SJTU</h3>
-                <p class="cv-subtitle">Research Assistant — Embodied Agent</p>
+                <p class="cv-subtitle">Research Assistant (advised by <a href="https://yaomarkmu.github.io/" target="_blank" rel="noopener noreferrer">Prof. Yao Mu</a>) — Embodied Agent · RSI · Benchmark</p>
               </div>
+              <p class="cv-time">Oct. 2026 — Present</p>
             </div>
           </div>
         </div>
@@ -169,7 +170,7 @@ description: "Personal academic homepage of Chen Jing (经宸), a Mechanical Eng
         <div class="overview-workshop__body">
           <p class="overview-workshop__event"><a href="https://mobile-manipulation.net/events/moma-iros26/" target="_blank" rel="noopener noreferrer">MoMA.v5 Workshop <span aria-hidden="true">·</span> IEEE/RSJ IROS 2026</a></p>
           <h3 class="overview-workshop__title">Learning Holistic Whole-Body Loco-Manipulation with a Bipedal Mobile Manipulator</h3>
-          <p class="overview-workshop__status">Our short paper was accepted for a poster session and a 2-minute spotlight presentation.</p>
+          <p class="overview-workshop__status">Short-paper version of BipedalWBC, accepted for a poster session and a 2-minute spotlight presentation.</p>
           <p class="overview-workshop__meta">Pittsburgh, USA <span aria-hidden="true">·</span> <time datetime="2026-09-27">September 27, 2026</time></p>
           <nav class="overview-workshop__links overview-publication__links" aria-label="Workshop related links">
             <a href="assets/posters/iros-2026-moma-poster.pdf" target="_blank" rel="noopener noreferrer">Poster</a>

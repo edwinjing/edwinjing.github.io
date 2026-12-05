@@ -71,7 +71,7 @@ theme:
       accent: custom           # 强调色 (链接、按钮颜色)
       toggle:
         icon: material/weather-night
-        name: 切换至深色模式
+        name: Switch to dark mode
 
     # 暗色模式配置
     - media: "(prefers-color-scheme: dark)"
@@ -80,7 +80,7 @@ theme:
       accent: custom
       toggle:
         icon: material/weather-sunny
-        name: 切换至浅色模式
+        name: Switch to light mode
 
   # 字体由 edwinos.css 的本地 WOFF2 @font-face 管理，避免访问 Google Fonts。
   font: false
@@ -172,7 +172,7 @@ extra_javascript:
   - javascripts/ui-perf.js?v=20261111d
 
 extra_css:
-  - stylesheets/edwinos.css?v=20261202  # Unified EdwinOS cascade
+  - stylesheets/edwinos.css?v=20261205a  # Unified EdwinOS cascade
 
 # --- 7. Academic homepage ---
 nav:

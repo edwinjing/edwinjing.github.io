@@ -37,6 +37,7 @@ entries:
       year: ""
       status: ""
       rank: ""
+    contribution: "Contribution: RL reward tuning (Isaac Lab) · Sim2Sim validation (MuJoCo) · Real-robot deployment (LimX TRON 1 + ARX L5)"
     award: ""
     lead: false
     links:

@@ -437,21 +437,26 @@ def render_publications(data: Mapping[str, Any], repo_root: Path | None = None) 
         )
         initial_image_rendered = initial_image_rendered or bool(image)
         authors_markup = _render_authors(authors, collapse_after, entry_id)
+        contribution = _text(entry.get("contribution"), f"{label}.contribution", required=False)
+        contribution_markup = (
+            f'<p class="overview-publication__contribution">{html.escape(contribution)}</p>' if contribution else ""
+        )
         venue = _render_venue(entry.get("venue"), f"{label}.venue")
         award = _text(entry.get("award"), f"{label}.award", required=False)
         award_markup = (
             f'<p class="overview-publication__award"><span>{html.escape(award)}</span></p>' if award else ""
         )
         links = _render_links(entry.get("links"), f"{label}.links", "overview-publication__links")
+        meta_row = f'<div class="overview-publication__meta-row">{venue}{links}</div>'
         rendered_entries.append(
             f'<li class="{item_classes}" id="publication-{html.escape(entry_id, quote=True)}">'
             + media
             + '<div class="overview-publication__body">'
             + f'<h3 class="overview-publication__title">{html.escape(title)}</h3>'
             + authors_markup
-            + venue
+            + contribution_markup
+            + meta_row
             + award_markup
-            + links
             + "</div></li>"
         )
 
