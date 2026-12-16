@@ -48,7 +48,7 @@
 
 - `id` 必须唯一，只能使用小写字母、数字、`-` 和 `_`。
 - 自己的作者项填写 `self: true`；名字恰好为 `Chen Jing` 时也会自动识别。
-- `marks` 可以填写 `*`、`†` 或 `§`，含义在 `settings.author_notes` 中维护。
+- `marks` 支持 `*`（共同一作）、`§`（共同项目负责人）和 `†`（通讯作者），可组合使用，如 `*§`。全局图例由 `settings.author_notes` 维护。
 - 只有确实需要强调第一作者、共同一作等贡献时才填写 `lead: true`。页面不会根据
   姓名顺序猜测贡献关系。
 - 作者数超过 `collapse_after` 且名单包含自己时，默认保留首位作者、Chen Jing、
@@ -120,15 +120,17 @@
 最新的 `visible_count` 条会直接显示，更早的条目自动进入 `Show more`。
 页面日期统一自动显示为 `MM/YYYY`，原始 `date` 仍填写完整的 `YYYY-MM-DD`，
 用于正确排序和机器可读的日期。
-如果链接应直接落在句子中的某个短语上，可用 `inline_link`；其 `label` 必须在
-`text` 中恰好出现一次：
+单个行内链接使用 `inline_link`，多个使用 `inline_links` 列表。每个 `label` 必须在
+`text` 中恰好出现一次，且各短语不能重叠。
 
 ```yaml
   - date: "2026-09-16"
-    text: "Our short paper was accepted at the MoMA.v5 Workshop at IROS 2026."
-    inline_link:
-      label: "MoMA.v5 Workshop at IROS 2026"
-      url: "https://example.com/workshop"
+    text: "🎉 BipedalWBC was selected for a 2-minute spotlight talk at the MoMA.v5 Workshop at IROS 2026!"
+    inline_links:
+      - label: "BipedalWBC"
+        url: "https://wholebodyrobotics.github.io/BipedalWBC/"
+      - label: "MoMA.v5 Workshop at IROS 2026"
+        url: "https://mobile-manipulation.net/events/moma-iros26/"
 ```
 
 ## 本地预览、检查和发布

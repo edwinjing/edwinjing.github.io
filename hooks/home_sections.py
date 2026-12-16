@@ -35,7 +35,7 @@ PUBLICATION_IMAGE_MAX_PIXELS = 2_000_000
 PUBLICATION_PREVIEW_ROOT = "assets/videos/publications/"
 PUBLICATION_PREVIEW_MAX_BYTES = 3 * 1024 * 1024
 SAFE_ID_RE = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
-AUTHOR_MARKS = frozenset("*†§")
+AUTHOR_MARKS = ("*", "§", "†")
 
 
 class HomeSectionError(ValueError):
@@ -140,31 +140,44 @@ def _render_links(links: Any, label: str, css_class: str) -> str:
     return f'<nav class="{css_class}" aria-label="Related links">' + "".join(rendered) + "</nav>"
 
 
+def _news_body(entry: Mapping[str, Any], plain_text: str, index: int) -> str:
+    field = f"news.entries[{index}]"
+    links = list(_sequence(entry.get("inline_links", []), f"{field}.inline_links"))
+    if entry.get("inline_link") not in (None, ""):
+        links.append(entry["inline_link"])
+
+    matches = []
+    for link_index, raw in enumerate(links):
+        label = f"{field}.inline_links[{link_index}]"
+        link = _mapping(raw, label)
+        phrase = _text(link.get("label"), f"{label}.label")
+        url = _url(link.get("url"), f"{label}.url")
+        if plain_text.count(phrase) != 1:
+            raise HomeSectionError(f"{label}.label must appear exactly once in text")
+        matches.append((plain_text.index(phrase), phrase, url))
+
+    parts = []
+    cursor = 0
+    for start, phrase, url in sorted(matches):
+        if start < cursor:
+            raise HomeSectionError(f"{field} inline links must not overlap")
+        parts.append(html.escape(plain_text[cursor:start]))
+        parts.append(
+            f'<a class="overview-news-inline-link" href="{html.escape(url, quote=True)}"'
+            f'{_external_link_attributes(url)}>{html.escape(phrase)}</a>'
+        )
+        cursor = start + len(phrase)
+    parts.append(html.escape(plain_text[cursor:]))
+    return "".join(parts)
+
+
 def _render_news_item(entry: Mapping[str, Any], index: int) -> tuple[date, str]:
     published = _date_value(entry.get("date"), f"news.entries[{index}].date")
     display_date = published.strftime("%m/%Y")
     plain_text = _text(entry.get("text"), f"news.entries[{index}].text")
     # News announcements consistently celebrate good news, including future entries.
     plain_text = plain_text.rstrip(".!?。！？…") + "!"
-    inline_link = entry.get("inline_link")
-    if inline_link in (None, ""):
-        body = html.escape(plain_text)
-    else:
-        link = _mapping(inline_link, f"news.entries[{index}].inline_link")
-        link_label = _text(link.get("label"), f"news.entries[{index}].inline_link.label")
-        link_url = _url(link.get("url"), f"news.entries[{index}].inline_link.url")
-        if plain_text.count(link_label) != 1:
-            raise HomeSectionError(
-                f"news.entries[{index}].inline_link.label must appear exactly once in text"
-            )
-        before, after = plain_text.split(link_label)
-        body = (
-            html.escape(before)
-            + f'<a class="overview-news-inline-link" href="{html.escape(link_url, quote=True)}"'
-            + _external_link_attributes(link_url)
-            + f">{html.escape(link_label)}</a>"
-            + html.escape(after)
-        )
+    body = _news_body(entry, plain_text, index)
     links = _render_links(entry.get("links"), f"news.entries[{index}].links", "overview-news-links")
     markup = (
         "<li>"
@@ -210,7 +223,7 @@ def _author(entry: Any, label: str, self_author: str) -> Mapping[str, Any]:
     name = _text(raw.get("name"), f"{label}.name")
     marks = _text(raw.get("marks"), f"{label}.marks", required=False)
     if any(mark not in AUTHOR_MARKS for mark in marks):
-        raise HomeSectionError(f"{label}.marks may only contain *, †, or §")
+        raise HomeSectionError(f"{label}.marks may only contain {', '.join(AUTHOR_MARKS)}")
     url = _text(raw.get("url"), f"{label}.url", required=False)
     if url:
         url = _url(url, f"{label}.url")
@@ -466,10 +479,10 @@ def render_publications(data: Mapping[str, Any], repo_root: Path | None = None) 
     result = '<ul class="overview-publication-list">' + "".join(rendered_entries) + "</ul>"
     notes = _mapping(settings.get("author_notes", {}), "publications.settings.author_notes")
     note_parts = []
-    for mark in ("*", "†", "§"):
+    for mark in AUTHOR_MARKS:
         note = _text(notes.get(mark), f"publications.settings.author_notes.{mark}", required=False)
         if mark in used_marks and note:
-            note_parts.append(f"{html.escape(mark)} {html.escape(note)}")
+            note_parts.append(f"<span>{html.escape(mark)} {html.escape(note)}</span>")
     if note_parts:
         result += '<p class="overview-publication-notes">' + " · ".join(note_parts) + "</p>"
     return result

@@ -7,11 +7,45 @@ settings:
   self_author: "Chen Jing"
   collapse_after: 7
   author_notes:
-    "*": "Equal contribution"
+    "*": "Co-first author"
     "†": "Corresponding author"
-    "§": "Project lead"
+    "§": "Co-project leader"
 
 entries:
+  - id: "roborsibench"
+    title: "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents"
+    image: "assets/images/publications/roborsibench.webp"
+    image_alt: "RoboRSIBench task graph, Playground–Exam protocol, and skill transfer results across kitchen, laboratory, and supermarket tasks"
+    authors:
+      - name: "Weiye Hu"
+        marks: "*§"
+      - name: "Baijun Chen"
+        marks: "*§"
+      - name: "Zhangzheng Tu"
+        marks: "*"
+      - name: "Chen Jing"
+        self: true
+      - name: "Zeming Yang"
+      - name: "Zihuan Peng"
+      - name: "Zanxin Chen"
+      - name: "Yuhao Wang"
+      - name: "Shengfang Zhai"
+      - name: "Zihan Yang"
+      - name: "Jiaheng Zhang"
+      - name: "Mingyu Ding"
+      - name: "Weinan Zhang"
+      - name: "Xiaokang Yang"
+      - name: "Yao Mu"
+        marks: "†"
+    venue:
+      name: "Under Review"
+    lead: false
+    links:
+      - label: "Project Page"
+        url: "https://scalelab-evolve.github.io/roborsibench.github.io/"
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2612.25122"
+
   - id: "bipedal-wbc"
     title: "Learning Holistic Whole-Body Loco-Manipulation with a Bipedal Mobile Manipulator"
     image: "assets/images/publications/bipedal-wbc.webp"
@@ -37,14 +71,11 @@ entries:
       year: ""
       status: ""
       rank: ""
-    contribution: "Contribution: RL reward tuning (Isaac Lab) · Sim2Sim validation (MuJoCo) · Real-robot deployment (LimX TRON 1 + ARX L5)"
     award: ""
     lead: false
     links:
       - label: "Project Page"
         url: "https://wholebodyrobotics.github.io/BipedalWBC/"
-      - label: "Paper"
-        url: "https://arxiv.org/pdf/2609.18930"
       - label: "arXiv"
         url: "https://arxiv.org/abs/2609.18930"
       - label: "Video"

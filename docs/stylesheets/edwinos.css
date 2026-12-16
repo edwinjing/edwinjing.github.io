@@ -7496,6 +7496,7 @@ body.is-homepage .academic-home-layout .overview-publication__authors-full {
     font-family: inherit !important;
     font-weight: 400 !important;
     text-decoration: none !important;
+    white-space: nowrap;
 }
 
 body.is-homepage .academic-home-layout .academic-section .overview-publication__authors strong.overview-publication__author.is-self,
@@ -7662,6 +7663,10 @@ body.is-homepage .academic-home-layout .overview-publication__links a:hover {
     font-size: var(--overview-caption-size, 12px);
     font-weight: 400;
     line-height: 1.65;
+}
+
+.academic-home-layout .overview-publication-notes > span {
+    white-space: nowrap;
 }
 
 .academic-home-layout .overview-section-empty {

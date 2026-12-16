@@ -1,13 +1,19 @@
 # Overview > Recent News
 # Add a new entry anywhere in this list; the build sorts entries newest-first.
-# Use quoted YYYY-MM-DD dates. An optional inline_link can link one exact
-# phrase inside text; optional links appear after the text.
+# Use quoted YYYY-MM-DD dates. Use inline_link for one phrase or inline_links
+# for several phrases. Optional links appear after the text.
 # Celebrate good news: end every announcement with ! (also enforced at build time).
 
 settings:
   visible_count: 5
 
 entries:
+  - date: "2026-12-16"
+    text: "We released RoboRSIBench, drawing interest at Harvard and NUS!"
+    inline_link:
+      label: "RoboRSIBench"
+      url: "https://scalelab-evolve.github.io/roborsibench.github.io/"
+
   # Month-only announcement; the first day is used only for chronological sorting.
   - date: "2026-11-01"
     text: "Awarded the Zhejiang Provincial Government Scholarship!"
@@ -16,7 +22,9 @@ entries:
     text: "Honored as Outstanding Student, Pacesetter in Academic Excellence, and Pacesetter in International Exchange by Zhejiang University!"
 
   - date: "2026-09-16"
-    text: "🎉 Our short paper was accepted for a 2-minute spotlight presentation at the MoMA.v5 Workshop at IROS 2026!"
-    inline_link:
-      label: "MoMA.v5 Workshop at IROS 2026"
-      url: "https://mobile-manipulation.net/events/moma-iros26/"
+    text: "🎉 BipedalWBC was selected for a 2-minute spotlight talk at the MoMA.v5 Workshop at IROS 2026!"
+    inline_links:
+      - label: "BipedalWBC"
+        url: "https://wholebodyrobotics.github.io/BipedalWBC/"
+      - label: "MoMA.v5 Workshop at IROS 2026"
+        url: "https://mobile-manipulation.net/events/moma-iros26/"
