@@ -83,7 +83,7 @@ assert all(
 ), "Friends shows a table of contents"
 assert "https://edwinjing-blog.com/HOME/friends/" not in html + friends_html
 cards = [attrs["href"] for tag, attrs in friends.nodes if tag == "a" and "friend-card" in attrs.get("class", "").split()]
-assert cards == ["https://thezsc.com/", "https://horacech.github.io/"], cards
+assert cards == ["https://thezsc.com/", "https://horacech.github.io/", "https://1scq.github.io/"], cards
 assert "https://thezsc.com/avatar.jpg" in friends_html
 for profile in (html, friends_html):
     assert f'data-friend-count-static="true">{len(cards)}</span>' in profile, "Friends count differs from the rendered cards"
@@ -104,8 +104,8 @@ assert len(chapters) == 7 and all(
 ), chapters
 portrait = next(attrs["src"] for tag, attrs in friends.nodes if tag == "img" and "avatar-edwin" in attrs.get("src", ""))
 resume = next(attrs["href"] for tag, attrs in friends.nodes if tag == "a" and attrs.get("class") == "btn-github-action")
-avatars = re.findall(r"url\('([^']*horace-chan-[^']+)'\)", friends_html)
-assert len(avatars) == 2
+avatars = re.findall(r"url\('([^']*assets/images/friends/[^']+)'\)", friends_html)
+assert {Path(url).name for url in avatars} == {"horace-chan-light.jpg", "horace-chan-dark.jpg", "chengqi-shi.jpg"}
 for url in (portrait, resume, *avatars):
     resolved = urljoin(friends_url, url)
     assert resolved.startswith(home_url + "assets/") and (site / urlsplit(resolved).path.lstrip("/")).is_file(), url

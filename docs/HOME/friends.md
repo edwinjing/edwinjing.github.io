@@ -34,6 +34,16 @@ Here are the websites I follow and recommend.
     </span>
 </a>
 
+<a href="https://1scq.github.io/" target="_blank" rel="noopener" class="friend-card">
+    <span class="friend-card__surface">
+        <span class="friend-avatar" aria-hidden="true" style="background-image: url('../../assets/images/friends/chengqi-shi.jpg');"></span>
+        <span class="friend-info">
+            <span class="friend-name">ChengqiShi</span>
+            <span class="friend-desc">Think more</span>
+        </span>
+    </span>
+</a>
+
 </div>
 
 ## Link Exchange
